@@ -1,0 +1,16 @@
+RESULTADOS DEMONSTRATIVOS
+
+Ransomware:
+- Demonstração conceitual apresentada no terminal.
+- Arquivos não foram acessados ou modificados.
+- Nenhuma criptografia ou descriptografia foi executada.
+
+Keylogger:
+- Entrada fornecida voluntariamente pelo usuário no terminal.
+- Nenhuma captura global ou furtiva de teclas.
+- Nenhum arquivo de registro criado.
+- Nenhum dado enviado por e-mail ou rede.
+
+Observação:
+Estes registros descrevem o escopo previsto das demonstrações seguras.
+Não representam testes de malware real nem resultados de um incidente.
