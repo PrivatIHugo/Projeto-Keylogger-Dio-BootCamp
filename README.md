@@ -1,20 +1,24 @@
 # Estudo de Ransomware e Keylogger com Python
 
-Projeto educacional desenvolvido para o desafio da DIO. O objetivo é compreender, documentar e demonstrar de forma segura conceitos relacionados a ransomware e keylogger, além de estudar medidas de prevenção e defesa.
+Projeto educacional desenvolvido como parte dos desafios da DIO. O objetivo é compreender, documentar e demonstrar conceitos relacionados a ransomware e keylogger, explorando também medidas de prevenção e defesa na segurança da informação.
 
 ## Objetivos
-- Entender, em nível conceitual, como funciona um ransomware.
+
+- Entender conceitualmente o funcionamento de um ransomware.
 - Compreender como um keylogger pode capturar entradas do usuário.
-- Identificar riscos e sinais de comprometimento.
-- Conhecer medidas de prevenção, detecção e resposta.
+- Identificar riscos e possíveis sinais de comprometimento.
+- Conhecer medidas de prevenção, detecção e resposta a incidentes.
 
 ## Escopo e segurança
-Este repositório é uma demonstração didática. **Não contém malware funcional**:
-- O módulo de ransomware apenas apresenta, no terminal, as etapas que um ransomware poderia realizar. Não criptografa, altera, renomeia ou exclui arquivos.
-- O módulo de keylogger recebe um texto digitado voluntariamente no próprio terminal. Não monitora teclado, não funciona em segundo plano e não envia informações por e-mail ou rede.
-- Não há persistência, furtividade, evasão de antivírus, propagação ou acesso a sistemas externos.
 
-## Estrutura
+Este repositório apresenta simulações didáticas e **não contém malware funcional**.
+
+- **Ransomware:** o simulador apresenta, no terminal, etapas que um ransomware poderia realizar. Não criptografa, altera, renomeia ou exclui arquivos.
+- **Keylogger:** o simulador recebe um texto digitado voluntariamente pelo usuário no terminal. Não monitora o teclado nem funciona em segundo plano.
+- Não existem mecanismos de persistência, furtividade, evasão de antivírus, propagação ou comunicação com sistemas externos.
+
+## Estrutura do projeto
+
 ```text
 projeto-malwares-python/
 ├── README.md
@@ -28,19 +32,60 @@ projeto-malwares-python/
     └── resultados_demonstrativos.txt
 ```
 
-## Como consultar
-Leia primeiro `docs/relatorio_tecnico.md`. Os scripts são opcionais e servem apenas para ilustrar conceitos sem modificar arquivos nem capturar teclas globalmente.
+## Tecnologias utilizadas
 
-Para executar uma demonstração, com Python 3 instalado:
+- Python 3
+- Terminal
+- Visual Studio Code / ambiente de desenvolvimento
+
+## Como executar
+
+É necessário ter o Python 3 instalado.
+
+**1. Clonar o repositório:**
+
+```bash
+git clone URL_DO_SEU_REPOSITORIO
+```
+
+**2. Acessar a pasta do projeto:**
+
+```bash
+cd projeto-malwares-python
+```
+
+**3. Executar o simulador de ransomware:**
+
 ```bash
 python ransomware/simulador.py
+```
+
+**4. Executar o simulador de keylogger:**
+
+```bash
 python keylogger/simulador.py
 ```
 
-No simulador de keylogger, o texto é fornecido conscientemente pelo usuário e exibido apenas na sessão local. Nada é salvo ou transmitido.
+No simulador de keylogger, o texto é fornecido conscientemente pelo usuário e exibido apenas na sessão local, sem armazenamento ou transmissão.
+
+## Documentação e resultados
+
+O relatório técnico está disponível em:
+
+`docs/relatorio_tecnico.md`
+
+Os resultados demonstrativos podem ser consultados em:
+
+`results/resultados_demonstrativos.txt`
 
 ## Conclusão
-O estudo demonstra que ransomware e keyloggers ameaçam a confidencialidade, integridade e disponibilidade das informações. A prevenção depende de atualizações, proteção de endpoints, backups testados, autenticação forte, menor privilégio e conscientização dos usuários.
 
-**Autor:** PrivatIHugo  
+O estudo permitiu compreender os riscos que ransomware e keyloggers representam para a confidencialidade, integridade e disponibilidade das informações.
+
+Também reforçou a importância de medidas preventivas, como atualizações de segurança, proteção de endpoints, backups testados, autenticação forte, princípio do menor privilégio e conscientização dos usuários.
+
+---
+
+**Autor:** PrivatIHugo
+
 **Finalidade:** estudo e portfólio educacional.
